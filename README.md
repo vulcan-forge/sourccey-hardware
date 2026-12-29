@@ -1,5 +1,7 @@
 ﻿# Sourccey Hardware
 
+> **Sourccey has launched as an open-source robot!** Meet Sourccey at [vulcanrobotics.ai](https://vulcanrobotics.ai/).
+
 Open-source mechanical hardware files for a robot platform and matching teleoperator assembly.
 
 Last Updated: 04/21/2026
